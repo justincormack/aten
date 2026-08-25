@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-HOST="${ATEN_PDU_HOST:-192.168.1.169}"
+HOST="${ATEN_PDU_HOST:-192.168.1.170}"
 PORT="${ATEN_PDU_PORT:-23}"
 USER_NAME="${ATEN_PDU_USER:-teladmin}"
 PASSWORD="${ATEN_PDU_PASS:-telpwd}"
